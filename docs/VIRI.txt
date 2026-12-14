@@ -1,0 +1,112 @@
+HVH ARCHIVE – VIRI IN AVTORJI
+Datum preverjanja: 30. 11. 2026.
+
+PODATKI O IGRI
+Valve / Counter-Strike 2: https://www.counter-strike.net/cs2
+Valve / Steam CS2: https://store.steampowered.com/app/730/CounterStrike_2/
+Valve / Steam CS:GO: https://store.steampowered.com/app/4465480/
+HLTV / zgodovinski kontekst prehoda 2023: https://www.hltv.org/news/37221/csgo-remains-available-on-steam-in-frozen-build
+
+PROJEKTI
+Neverlose: https://neverlose.cc/
+Fatality: https://fatality.win/
+gamesense: https://gamesense.pub/
+FrostBite: https://frostbite.wtf/
+Frostbite, javni kanal: https://www.youtube.com/@Frostbite-wtf
+Frostbite kaže zasebno skupnost z registracijo s povabilom. Javni kanal objavlja community alpha in Early Access media.
+Podatki o cenah, dosegljivosti povabil in uspešnosti niso izmišljeni ali ocenjeni.
+
+SLOVAR
+Osnovni pomen HvH in splošni izrazi: https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+Žargon skupnosti: https://forum.neverlose.cc/ in javne uporabniške objave CS skupnosti.
+Razlage so kratke avtorske parafraze; izrazi niso uradni standard Valve.
+
+VIDEI – POVEZAVE, KI JIH JE POSLAL UPORABNIK
+FrostBite / prvotni izbrani video: https://www.youtube.com/watch?v=obvFq31hk2w
+Neverlose: https://www.youtube.com/watch?v=mna-oYTIuIU
+Fatality: https://www.youtube.com/watch?v=cfQM3IatHlk
+gamesense: https://www.youtube.com/watch?v=3KjDMIY-4A0
+Videi niso preneseni; vdelani so z YouTube iframe in ostajajo na YouTubu.
+Vdelava ali dostopnost se lahko spremeni po odločitvi avtorja ali YouTuba.
+
+IZVIRNE SLIKE
+
+gamesense-menu.jpg
+gamesense, posnetek uporabnika Steam
+Izvirna objava: https://steamcommunity.com/sharedfiles/filedetails/?id=1573395208
+Slika: https://images.steamusercontent.com/ugc/949593428627168259/731E7F96F74E17082F9A41DC893B140ED96EC28A/?imw=1920&imh=1080
+
+fatality-menu.jpg
+Fatality CS2, javno objavljena predstavitvena slika
+Izvirna objava: https://iniquus.io/directory/fatality-win-hvh-cs2-cheat/
+Slika: https://iniquus.io/wp-content/uploads/2025/02/fatality.win-cs2-hvh-cheat.jpg
+
+neverlose-menu.jpg
+Neverlose CS2, uporabniški posnetek foruma
+Izvirna objava: https://forum.neverlose.cc/t/how-to-fix-bhop-lag/414761
+Slika: https://forum.neverlose.cc/uploads/default/original/4X/6/9/4/6944e45e453af8de476011f2e3909b2047bace83.jpeg
+
+neverlose-hvh.jpg
+nukes, objava HvH na forumu Neverlose
+Izvirna objava: https://forum.neverlose.cc/t/nukes-hvh-config-meta-dominator-for-neverlose-unstoppable-ragebot-godlike-esp-media-bonus-sub-giveaway-101-happy-users-1-49-nle-deal/566188
+Slika: https://forum.neverlose.cc/uploads/default/optimized/4X/a/8/8/a88871b54107fa2f64fd3a1ffb6dd22b502947af_2_1035x582.jpeg
+
+neverlose-csgo.jpg
+Neverlose Market, uporabniški posnetek CS:GO
+Izvirna objava: https://en.neverlose.cc/market/item?id=7mlPE7
+Slika: https://en.neverlose.cc/static/market_screens/7mlPE7/1.jpg?t=1658144401
+
+hvh-vertigo.jpg
+Mishkat, CS2 HvH, Vertigo
+Izvirna objava: https://forum.neverlose.cc/t/cs2-mishkats-community-hvh-config-spread-no-spread-1-49-nle/392224
+Slika: https://forum.neverlose.cc/uploads/default/optimized/4X/f/d/a/fdab463bb233ec8e5ce5cda343ed18744f0f227f_2_1024x576.jpeg
+
+hvh-colors.jpg
+Neverlose, predstavitev vizualnih slogov
+Izvirna objava: https://forum.neverlose.cc/t/topic/425812
+Slika: https://forum.neverlose.cc/uploads/default/original/4X/1/f/5/1f5eb673aa6844369bdc04a1ccfe5a800e679a21.jpeg
+
+hvh-legacy.jpg
+TESSLA, CS:GO, vizualni prikaz igralcev
+Izvirna objava: https://forum.neverlose.cc/t/tessla-hvh-config-neverlose-3-0-k-d-5-only-70-off-2v2/311274
+Slika: https://forum.neverlose.cc/uploads/default/original/3X/0/f/0feec4e63dcbb3acd089006d550c1421b1652ffc.jpeg
+
+hvh-scout.jpg
+Neverlose Market, CS:GO, SSG 08
+Izvirna objava: https://cf.neverlose.cc/market/item?id=OHbjaX
+Slika: https://cf.neverlose.cc/static/market_screens/OHbjaX/0.jpg?t=1675252428
+
+
+
+
+
+
+cs2-3.jpg
+Valve / uradna slika cs2 na Steamu.
+Slika: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_54b9c26b028c84d5f8a5316f31ae6203953ed84d.1920x1080.jpg?t=1793054556
+
+DODATNO
+Napis FrostBite na strani je avtorska tipografska upodobitev za ta projekt, ne izvirni logotip ali posnetek programa.
+Slike so vključene kot del neuradne šolske predstavitve. Navedba vira ni prenos avtorskih pravic.
+Projekt je pripravljen za osebni ogled in šolsko nalogo.
+
+FROST EDITION
+Favicon in ikone: originalna geometrijska snežinka, izdelana za to spletno stran.
+Ikone niso uradni logotip projekta FrostBite.
+YouTube – identiteta vdelanega predvajalnika:
+https://developers.google.com/youtube/terms/required-minimum-functionality#embedded-player-api-client-identity
+YouTube – kode napak predvajanja:
+https://developers.google.com/youtube/iframe_api_reference#onError
+
+LOKALNI PISAVI
+Inter: https://github.com/google/fonts/tree/main/ofl/inter
+Space Grotesk: https://github.com/google/fonts/tree/main/ofl/spacegrotesk
+Pisavi sta lokalno vključeni z latinico in razširjeno latinico za šumnike.
+Licenci SIL Open Font License sta priloženi v mapi fonts.
+
+VIZUALNA REFERENCA NOVE IZDAJE
+Digital Cover: https://digital-cover.com/
+Uporabljeno kot navdih za zelo veliko tipografijo, prizemni osrednji motiv,
+prekrivni meni in predstavitve projektov. Nobena njihova slika, logotip,
+besedilo ali izvirna koda ni vključena. Kristal in tipografski znak tega
+projekta sta avtorska elementa, izvedena samo s HTML in CSS.

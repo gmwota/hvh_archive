@@ -1,0 +1,56 @@
+VIDEI – KAKO ODPRETI STRAN
+
+Dvoklik index.html zadostuje za besedilo in slike. Za vdelane YouTube videe
+stran odpri prek HTTP ali HTTPS, namesto z naslovom file:///.
+Pri lokalni datoteki lahko brskalnik izpusti HTTP Referer, ki ga YouTube
+potrebuje za prepoznavanje spletne strani. Posledica je lahko napaka 153.
+To se ne odpravi samo z menjavo barv ali dodajanjem parametra v povezavo.
+
+MOZNOST 1: VS CODE + LIVE SERVER
+1. Razširi celoten ZIP.
+2. Če uporabljaš Visual Studio Code, v njem izberi File > Open Folder in
+   odpri razširjeno mapo projekt.
+3. V Extensions (Ctrl+Shift+X) poišči Live Server, avtor Ritwick Dey,
+   ter ga namesti. VS Code je na https://code.visualstudio.com/.
+4. V levem seznamu datotek desno klikni index.html in izberi
+   Open with Live Server. Uporabiš lahko tudi gumb Go Live.
+5. Brskalnik odpre HTTP naslov, običajno http://127.0.0.1:5500/index.html.
+   Uporabi naslov, ki ga odpre razširitev, ker je vrata mogoče spremeniti.
+6. Odpri Cheati & video in pritisni Play. VS Code naj ostane odprt.
+
+MOZNOST 2: CE IMAS NAMEŠCEN PYTHON
+1. Odpri mapo projekt v Raziskovalcu Windows.
+2. Klikni naslovno vrstico, vpiši cmd in pritisni Enter.
+3. V oknu za ukaze zaženi:
+   py -m http.server 5500 --bind 127.0.0.1
+4. V brskalniku odpri:
+   http://127.0.0.1:5500/index.html
+5. Okno pusti odprto, dokler gledaš stran. Ko končaš, pritisni Ctrl+C.
+Če ukaz py ne obstaja, poskusi python namesto py. Če Python ni nameščen,
+uporabi prvo možnost. To je lokalni predogled na tvojem računalniku.
+
+NA OBICAJNEM SPLETNEM GOSTOVANJU
+Objavljena statična stran se odpira prek HTTP/HTTPS in ne potrebuje teh
+korakov lokalnega zagona. Stran naj uporablja Referrer-Policy
+strict-origin-when-cross-origin. Ta nastavitev je vključena v vseh HTML
+straneh in pri predvajalnikih. Za lokalni ogled gostovanje ni potrebno.
+
+CE VIDEO SE VEDNO NE DELA
+- Preveri internet in možnost predvajanja na izvirnem YouTube naslovu.
+- Avtor lahko izklopi vdelavo; napaki 101 in 150 pomenita zavrnjeno vdelavo.
+  V tem primeru uporabi povezavo Odpri na YouTubu pod videom.
+- Zasebni, odstranjeni ali starostno omejeni videi imajo lahko dodatne omejitve.
+- Če blokator vsebin ali stroga zaščita zasebnosti blokira YouTube, lahko
+  za to lokalno stran dovoliš predvajalnik oziroma poskusiš običajni brskalnik.
+- Favicon se lahko shrani v predpomnilnik. Za novo ikono osveži s Ctrl+F5.
+
+KAJ JE SPREMENJENO V KODI
+Vsi predvajalniki uporabljajo iframe, controls=1, playsinline=1 in rel=0,
+allowfullscreen ter referrerpolicy="strict-origin-when-cross-origin".
+Celotna stran ima tudi meta name="referrer" z enako vrednostjo.
+Ni samodejnega predvajanja ali lastnega JavaScripta.
+Te nastavitve ne morejo odpraviti omejitev, ki jih določi avtor videa.
+
+URADNA DOKUMENTACIJA
+https://developers.google.com/youtube/iframe_api_reference#onError
+https://developers.google.com/youtube/terms/required-minimum-functionality#embedded-player-api-client-identity

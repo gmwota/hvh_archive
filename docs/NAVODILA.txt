@@ -1,0 +1,154 @@
+FROST COVER – NOVA CELOTNA ZASNOVA
+Vizualni vzor: https://digital-cover.com/
+Prenovljene so vse strani; vsebinska besedila, povezave in sidra so ohranjeni.
+
+- Velik dekorativni znak Frost Archive in lasten animiran kristal iz CSS ploskev.
+- Pravi naslov h1 ostaja ločen in dostopen bralnikom zaslona.
+- Prekrivni meni na telefonu in namizju: Meni odpre, Zapri zapre.
+- Za tipkovnico: s Tab izberi potrditveno polje menija in pritisni preslednico.
+- Izbor projektov uporablja večje slike in zamaknjeno mrežo na namizju.
+- Galerija se pomika tudi vodoravno; v njej lahko uporabiš tipkovnico.
+- Pisavi, fotografije, ikone ter štirje izbrani videi so ohranjeni.
+- Nobene lastne kode JavaScript, ogrodij ali zunanjih slik.
+- Pri sistemski nastavitvi zmanjšanega gibanja so animacije izklopljene.
+
+BARVE
+V css/style.css je skupna paleta v :root. --bg določa temno osnovo,
+--text svetlo besedilo in --ice ledeno akcentno barvo.
+
+VIDEI
+Za vdelano predvajanje odpri mapo prek lokalnega HTTP, na primer Live Server.
+Podrobni koraki ostajajo v docs/ODPIRANJE_VIDEOV.txt. Vdelava je odvisna tudi od
+nastavitev avtorja videa oziroma YouTuba.
+
+PREVERJANJE
+Preverjene so notranje povezave in sidra vseh petih strani, obstoj in berljivost
+slik, vsi izbrani video ID-ji in ohranitev vseh odstavkov. Najnižji izračunani
+kontrast besedila na osnovnih ozadjih je 6,70 : 1.
+Vizualni predogled v tem okolju ni uspel zaradi napake povezave do predogleda;
+predvajanje videov in prikaz na napravah je treba preveriti lokalno.
+
+AGENCY FROST – PRENOVA
+Lokalni pisavi Inter in Space Grotesk sta v mapi fonts skupaj z licencama.
+Pri kopiranju obdrži celotno mapo fonts; brez nje se uporabi sistemska pisava.
+Mobilni meni odpreš s klikom na Meni ali s fokusom na potrditveno polje in preslednico.
+Animacije pomikanja so postopna izboljšava; v starejših brskalnikih vsebina ostane vidna.
+Za zmanjšano gibanje se animacije in gladko pomikanje izklopijo.
+Vsi odstavki, slike, povezave in stara sidra so ohranjeni.
+
+FROST EDITION – POSODOBITEV
+Temno modra, ledeno modra in hladno bela paleta.
+Originalna snežinka za favicon, glavo strani in ikono bližnjice.
+Za videe preberi docs/ODPIRANJE_VIDEOV.txt in stran odpri prek lokalnega HTTP.
+
+HVH ARCHIVE – COUNTER-STRIKE HVH V CS:GO IN CS2
+
+ODPIRANJE
+Razširi celoten ZIP. V mapi projekt odpri index.html.
+Programov ChatGPT, Steam ali Counter-Strike ni treba nameščati za ogled strani.
+Besedilo, podstrani in slike so lokalni. Za YouTube videe in zunanje povezave
+potrebuješ internet. Če YouTube v lokalni datoteki javi napako (npr. 153) ali
+avtor onemogoči vdelavo, klikni »Odpri na YouTubu«. Za delujočo vdelavo lahko
+mapo objaviš na običajnem spletnem gostovanju, ki podpira statični HTML.
+Predvajalniki ne uporabljajo samodejnega predvajanja.
+
+STRUKTURA
+projekt/
+  index.html                domača stran in vstopna točka
+  site.webmanifest          nastavitve bližnjice spletne strani
+  pages/                    HTML-podstrani
+    csgo.html
+    cs2.html
+    cheati.html
+    slovar.html
+  css/
+    style.css               skupno oblikovanje vseh petih strani
+  images/                   fotografije in slike vsebine
+  fonts/                    lokalni pisavi in njuni licenci
+  icons/                    favicon in ikone bližnjic
+  docs/                     dokumentacija projekta
+    NAVODILA.txt
+    ODPIRANJE_VIDEOV.txt
+    VIRI.txt
+
+Za ogled odpri index.html v korenu projekta. Pri Live Serverju odpri celotno
+mapo projekt. Pri kopiranju projekta ohrani zgornjo razporeditev map.
+Poti na podstraneh uporabljajo ../ za vrnitev v korensko mapo.
+
+ODDAJA
+ZIP preimenuj v Priimek_Ime.zip s svojim pravim priimkom in imenom.
+V spletni učilnici odpri nalogo, izberi dodajanje oddaje, pripni ZIP in potrdi.
+Pred oddajo preizkusi vse strani in preberi kodo, da jo znaš razložiti.
+
+POMEMBNO ZA ZAGOVOR
+Strani so napisane samo v HTML in CSS, brez lokalne kode JavaScript,
+programskih ogrodij ali že izdelane spletne predloge.
+YouTube je zunanja storitev, prikazana z elementom iframe; projekt sam ne
+vsebuje JavaScripta. Predvajalnik izvaja YouTube, kar je ločeno od kode naloge.
+Če učitelj ne dovoljuje zunanjih predvajalnikov, se z njim dogovori o iframe.
+
+HTML
+<!DOCTYPE html> označi HTML5. html lang="sl" določi slovenščino.
+head vsebuje meta, title in link. body vsebuje prikazano stran.
+meta charset="UTF-8" poskrbi za šumnike. meta viewport omogoči mobilni prikaz.
+Domača stran uporablja href="css/style.css", podstrani pa href="../css/style.css".
+Obe poti povežeta stran z isto skupno datoteko CSS.
+header je glava, nav navigacija, main osrednja vsebina, section vsebinski razdelek,
+article samostojna vsebina, aside dodatna vsebina, footer noga.
+Na vsaki strani je en h1 ter več podnaslovov h2 in h3.
+p je odstavek, strong pomembno in em pomensko poudarjeno besedilo.
+img vstavi sliko, src določa pot, alt opis slike. width in height ohranita razmerje.
+figure združi sliko z opisom figcaption.
+a href="pages/csgo.html" poveže drugo datoteko. a href="#generaciji" poveže razdelek
+z id="generaciji" na isti strani. Slike so povezane do izvirnikov v mapi images.
+ul in li sta neurejen seznam in postavka. dl, dt in dd so opisni seznam, izraz
+in razlaga (uporabljeno v slovarju in seznamih podatkov).
+table, caption, thead, tbody, tr, th in td sestavljajo primerjalno tabelo.
+scope="col" ali scope="row" pove, ali je glava za stolpec ali vrstico.
+details in summary ustvarita odpiranje vprašanj FAQ brez JavaScripta.
+iframe vgradi YouTube predvajalnik. title ga opiše, allowfullscreen omogoči
+cel zaslon, loading="lazy" odloži nalaganje do približevanja predvajalniku.
+div združuje vsebino. hr je tematski prelom. <!-- ... --> je neviden komentar.
+
+CSS
+Selektor HTML elementa: body, p ali table.
+Selektor razreda: .button ali .wrap; povezan je z atributom class.
+Selektor ID: #kaj-je-hvh ali #slovar; povezan je z enkratnim atributom id.
+background-color in color določita ozadje in besedilo.
+font-family, font-size in font-weight določijo pisavo, velikost in debelino.
+text-align poravna besedilo; margin in padding določita zunanje in notranje odmike.
+border doda obrobo; width določi širino, max-width omeji največjo širino.
+.wrap uporablja width: 90%, max-width: 1240px in margin: 0 auto.
+display: grid postavi stolpce, gap razmik. Flexbox poravna navigacijo in gumbe.
+@media spremeni število stolpcev in velikosti na telefonu ali tablici.
+clamp(najmanj, prilagodljivo, največ) omeji prilagodljivo velikost naslovov.
+aspect-ratio ohranja razmerje slik in video predvajalnika.
+object-fit: cover zapolni okvir s sliko; contain pokaže celotno sliko v okvirju.
+:hover določi odziv ob miški, :focus-visible izriše fokus tipkovnice.
+border-radius zaobli robove, box-shadow doda senco.
+linear-gradient in radial-gradient ustvarita barvna preliva.
+transform premakne, zavrti ali poveča element. transition zgladi prehod.
+position: sticky ohrani meni pri vrhu. z-index določa vrstni red prekrivanja.
+@media (prefers-reduced-motion: reduce) odstrani prehode za občutljive uporabnike.
+@media print prilagodi osnovno postavitev za tisk.
+
+SAMOSTOJNE SPREMEMBE
+1. V index.html spremeni uvodno misel »Dve generaciji. Ena HvH scena.«.
+2. V css/style.css pri .button zamenjaj barvo #a6e9ff z drugo barvo.
+3. V pages/slovar.html poišči izraz CFG in dopolni njegovo razlago.
+4. V primerjalno tabelo dodaj nov tr z glavo th in dvema celicama td.
+5. Zamenjaj sliko: vstavi novo datoteko v images, popravi src in alt.
+6. Za drug video zamenjaj ID za /embed/ v src ter ID za watch?v= v povezavi.
+Po spremembah shrani datoteko in osveži brskalnik.
+
+OSNOVNE ZAHTEVE
+Domača stran vključuje HTML5, slovenščino, UTF-8, naslov, en h1, več kot tri
+podnaslove, več odstavkov, strong, em, več slik z alt, povezave, primerjalno
+tabelo s šestimi vrsticami podatkov, div, hr, komentarje in ločeno CSS datoteko.
+Seznam z najmanj tremi postavkami je dodan na domačo stran pod opisom HvH.
+V CSS so vse zahtevane lastnosti in vse tri zahtevane vrste selektorjev.
+
+AVTORSTVO
+Koda in besedilo sta pripravljena s pomočjo ChatGPT. Pred oddajo razumi in
+samostojno prilagodi del kode. Vsi viri zunanjih vsebin so v docs/VIRI.txt.
+Stran je neuradna predstavitev in ni povezana z Valve ali ponudniki programov.
